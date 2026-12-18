@@ -1,20 +1,20 @@
 ---
 title: "Blind Authors"
-subtitle: "A Directory of 63 Creators of Books While Blind or Low Vision"
+subtitle: "A Directory of 66 Creators of Books While Blind or Low Vision"
 description: "A directory of authors who are blind or have low vision, each the sole author of books first published in 2000 or later, with links to digital editions."
 license: "CC BY-SA 4.0"
 license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
 author: "Jamal Mazrui"
-date: "November 2026"
-version: "v2.34.0"
+date: "December 2026"
+version: "v2.35.0"
 lang: "en-US"
 toc: true
 toc-depth: 3
-abstract: "A directory of 63 blind or low-vision authors and 94 of their sole-authored books, each first published in 2000 or later and available today in a digital format through a working link. Authors are listed alphabetically by last name, with up to three books each, newest first, and a Profiles list."
+abstract: "A directory of 66 blind or low-vision authors and 97 of their sole-authored books, each first published in 2000 or later and available today in a digital format through a working link. Authors are listed alphabetically by last name, with up to three books each, newest first, and a Profiles list."
 keywords: [blindness, blind authors, low vision, accessibility, memoir, screen readers]
 ---
 
-This directory lists 63 authors who are blind or have low vision, along with selected books by each. It is meant as a resource for aspiring blind authors and as a way to find and reach the writers listed.
+This directory lists 66 authors who are blind or have low vision, along with selected books by each. It is meant as a resource for aspiring blind authors and as a way to find and reach the writers listed.
 
 This is one of three companion directories, alongside [Blind Developers](https://jamalmazrui.github.io/BlindDevelopers/) and [Blind Presenters](https://jamalmazrui.github.io/BlindPresenters/), and all three are merged in [Blind Creators](https://jamalmazrui.github.io/BlindCreators/). A related directory, [Blind Books](https://jamalmazrui.github.io/BlindBooks/), turns this one around: it lists every qualifying book by these authors, each with its category, formats, and year, plus statistics on the whole collection.
 
@@ -32,6 +32,8 @@ Authors are listed alphabetically by last name, with the books grouped by kind i
 This directory is English-language in scope: it relies on books and sources that can be read and verified in English. Blind authors writing in other languages are not represented here.
 
 Each listed book belongs to its author and publisher. This directory's own text and arrangement are available under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+Version 2.35.0, December 2026
 
 ## Table of Contents
 
@@ -89,6 +91,7 @@ Each listed book belongs to its author and publisher. This directory's own text 
 - [Kim Nova](#au-nova)
 - [James H. Omvig](#au-omvig)
 - [Ann K. Parsons](#au-parsons)
+- [David Paterson](#au-paterson)
 - [J. Pinto](#au-pinto)
 - [Maud Rowell](#au-rowell)
 - [Adrian Spratt](#au-spratt)
@@ -97,14 +100,16 @@ Each listed book belongs to its author and publisher. This directory's own text 
 - [Red Szell](#au-szell)
 - [David S. Tatel](#au-tatel)
 - [Abbie Johnson Taylor](#au-taylor)
+- [Sabriye Tenberken](#au-tenberken)
+- [Geerat Vermeij](#au-vermeij)
 - [Erik Weihenmayer](#au-weihenmayer)
 - [Kristen Witucki](#au-witucki)
 - [Books by Category](#books-by-category)
 
 ## By the Numbers {#by-the-numbers}
 
-- Between them, the 63 authors have 110 books, about 1.7 each, all listed in [Blind Books](https://jamalmazrui.github.io/BlindBooks/).
-- 70% of the authors have one book listed; 1 author has five or more.
+- Between them, the 66 authors have 114 books, about 1.7 each, all listed in [Blind Books](https://jamalmazrui.github.io/BlindBooks/).
+- 71% of the authors have one book listed; 1 author has five or more.
 - The books span 2001 to 2026; the most common form is Kindle.
 
 ## Authors (Alphabetical by Last Name)
@@ -625,6 +630,14 @@ Profiles: [Website](https://www.dldbooks.com/annparsons)
 A science-fiction novel.
 Format: Kindle.
 
+### David Paterson {#au-paterson}
+A former governor of New York, legally blind, and a radio host.
+Profiles: [Website](https://governordavidpaterson.com/)
+
+#### [Black, Blind, & In Charge: A Story of Visionary Leadership and Overcoming Adversity (2020)](https://governordavidpaterson.com/store) {#book-black-blind-in-charge}
+A memoir of overcoming disability and racial prejudice to become a state senator, lieutenant governor, and governor of New York.
+Format: Kindle.
+
 ### J. Pinto {#au-pinto}
 Profiles: [Goodreads](https://www.goodreads.com/author/show/14120336.J_E_Pinto), [Website](https://brightsideauthor.com/)
 
@@ -709,6 +722,21 @@ Format: Smashwords ebook (EPUB, MOBI, PDF).
 A memoir of love and caregiving through her husband's disabling illness.
 Format: Kindle.
 
+### Sabriye Tenberken {#au-tenberken}
+A German Tibetologist, blind since age twelve, who set up the first school for blind children in Tibet.
+
+#### [My Path Leads to Tibet: The Inspiring Story of the Blind Woman Who Brought Hope to the Children of Tibet (2003)](https://www.casadellibro.com/ebook-my-path-leads-to-tibet/9781628723700/15763549) {#book-my-path-leads-to-tibet}
+How she founded a school for blind children in Tibet, where they had been shunned and abandoned.
+Format: EPUB.
+
+### Geerat Vermeij {#au-vermeij}
+An evolutionary biologist and paleontologist, blind since age three, and Distinguished Professor Emeritus at the University of California, Davis.
+Profiles: [Wikipedia](https://en.wikipedia.org/wiki/Geerat_J._Vermeij)
+
+#### [The Evolutionary World: How Adaptation Explains Everything from Seashells to Civilization (2010)](https://www.barnesandnoble.com/w/evolutionary-world-geerat-j-vermeij/1100355914?type=eBook) {#book-evolutionary-world}
+Argues that evolution by adaptation explains not only living things but genomes and languages, economies, and human civilization.
+Format: NOOK.
+
 ### Erik Weihenmayer {#au-weihenmayer}
 An adventurer and athlete, the first blind person to summit Mount Everest.
 Profiles: [Website](https://erikweihenmayer.com/), [Wikipedia](https://en.wikipedia.org/wiki/Erik_Weihenmayer)
@@ -735,15 +763,19 @@ The same books grouped by kind, ordered by title within each group. For every bo
 
 ### Memoir and personal narrative {#cat-memoirandpersonaln}
 - [Across Two Novembers: A Year in the Life of a Blind Bibliophile (2016)](#book-across-two-novembers) — David L. Faucheux
-- [Blind: A Memoir (2011)](#book-blind-a-memoir) — Belo Cipriani
+- [Black, Blind, & In Charge: A Story of Visionary Leadership and Overcoming Adversity (2020)](#book-black-blind-in-charge) — David Paterson
 - [Blind Ambition: How to Go from Victim to Visionary (2021)](#book-blind-ambition) — Chad E. Foster
+- [The Blind Man of Hoy: A True Story (2014)](#book-blind-man-of-hoy) — Red Szell
 - [Blind Man's Bluff: A Memoir (2021)](#book-blind-mans-bluff) — James Tate Hill
 - [Blind Not Broken: Your Guide to Turning Loss and Grief into Happiness (2024)](#book-blind-not-broken) — Lucy Edwards
+- [Blind: A Memoir (2011)](#book-blind-a-memoir) — Belo Cipriani
 - [Blindness for Beginners: A Renewed Vision of the Possible (2018)](#book-blindness-for-beginners) — Maribel Steel
 - [Breaking Barriers: Working and Loving While Blind (2012)](#book-breaking-barriers) — Peter Altschul
+- [The Bumpy Road to Assisted Living: A Daughter's Memoir (2017)](#book-bumpy-road) — Mary Hiland
 - [C'mon Papa: Dispatches from a Dad in the Dark (2010)](#book-cmon-papa) — Ryan Knighton
 - [Cockeyed: A Memoir (2006)](#book-cockeyed) — Ryan Knighton
 - [Connecting Dots: A Blind Life (2025)](#book-connecting-dots) — Joshua A. Miele
+- [The Country of the Blind: A Memoir at the End of Sight (2023)](#book-country-of-the-blind) — Andrew Leland
 - [Daddy Won't Let Mom Drive the Car: True Tales of Parenting in the Dark (2019)](#book-daddy-wont-let-mom) — J. Pinto
 - [Destiny Is Debatable: A Memoir of Meningitis, Losing Sight, and the Love I Didn't See Coming (2026)](#book-destiny-is-debatable) — John B. Grimes
 - [Follow Your Dog: A Story of Love and Trust (2017)](#book-follow-your-dog) — Ann Chiappetta
@@ -754,13 +786,11 @@ The same books grouped by kind, ordered by title within each group. For every bo
 - [Insight Out: One Blind Woman's View of Her Life (2019)](#book-insight-out) — Mary Hiland
 - [Mobility Matters: Stepping Out in Faith (2014)](#book-mobility-matters) — Amy Bovaird
 - [My Ideal Partner: How I Met, Married, and Cared For the Man I Loved Despite Debilitating Odds (2016)](#book-my-ideal-partner) — Abbie Johnson Taylor
+- [My Path Leads to Tibet: The Inspiring Story of the Blind Woman Who Brought Hope to the Children of Tibet (2003)](#book-my-path-leads-to-tibet) — Sabriye Tenberken
+- [The Mystery of America: What I Learned and Love About this Country (2018)](#book-mystery-of-america) — Jalil Mortazavi
 - [Off the Grid: Living Blind Without the Internet (2015)](#book-off-the-grid) — Robert Kingett
 - [Sites Unseen: Traveling the World Without Sight (2010)](#book-sites-unseen) — Wendy S. David
 - [Stand Up or Sit Out: Memories and Musings of a Blind Wrestler, Runner, and All-Around Regular Guy (2019)](#book-stand-up-or-sit-out) — Anthony R. Candela
-- [The Blind Man of Hoy: A True Story (2014)](#book-blind-man-of-hoy) — Red Szell
-- [The Bumpy Road to Assisted Living: A Daughter's Memoir (2017)](#book-bumpy-road) — Mary Hiland
-- [The Country of the Blind: A Memoir at the End of Sight (2023)](#book-country-of-the-blind) — Andrew Leland
-- [The Mystery of America: What I Learned and Love About this Country (2018)](#book-mystery-of-america) — Jalil Mortazavi
 - [Touch the Top of the World: A Blind Man's Journey to Climb Farther than the Eye Can See (2001)](#book-touch-the-top) — Erik Weihenmayer
 - [Unseen: How I Lost My Vision but Found My Voice (2025)](#book-unseen) — Molly Burke
 - [Vision: A Memoir of Blindness and Justice (2024)](#book-vision-tatel) — David S. Tatel
@@ -841,6 +871,7 @@ The same books grouped by kind, ordered by title within each group. For every bo
 
 ### Science, history, and ideas {#cat-sciencehistoryandi}
 - [Christian Apologetics Through African Eyes (2018)](#book-christian-apologetics) — Reuben Kigame
+- [The Evolutionary World: How Adaptation Explains Everything from Seashells to Civilization (2010)](#book-evolutionary-world) — Geerat Vermeij
 - [Strange Truths: Objective Stories that Challenge Our Understanding of the World (2026)](#book-strange-truths) — Jamal Mazrui
 
 ### Food and cooking {#cat-foodandcooking}
